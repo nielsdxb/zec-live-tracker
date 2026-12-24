@@ -3,6 +3,21 @@
   "count": 12,
   "readings": [
     {
+      "id": "11653",
+      "timestamp_utc": "2026-12-24T08:00:12.561Z",
+      "hashrate_sol_s": "840000",
+      "zec_hour": 0.0012611272123675174,
+      "zec_day": 0.030267053096820415,
+      "zec_week": 0.2118693716777429,
+      "zec_30_days": 0.9080115929046124,
+      "usd_day": 21.983919633798838,
+      "difficulty_m": 121.96,
+      "block_time_s": 23.6,
+      "network_hashrate_gsol_s": 42.04,
+      "page_status": 200,
+      "source": "2CryptoCalc"
+    },
+    {
       "id": "11652",
       "timestamp_utc": "2026-12-24T07:50:08.037Z",
       "hashrate_sol_s": "840000",
@@ -164,21 +179,6 @@
       "difficulty_m": 126.26,
       "block_time_s": 24.75,
       "network_hashrate_gsol_s": 40.74,
-      "page_status": 200,
-      "source": "2CryptoCalc"
-    },
-    {
-      "id": "11641",
-      "timestamp_utc": "2026-12-24T06:00:13.338Z",
-      "hashrate_sol_s": "840000",
-      "zec_hour": 0.0012183738772658737,
-      "zec_day": 0.02924097305438097,
-      "zec_week": 0.20468681138066677,
-      "zec_30_days": 0.8772291916314291,
-      "usd_day": 21.08844603361096,
-      "difficulty_m": 126.24,
-      "block_time_s": 22.41,
-      "network_hashrate_gsol_s": 44.73,
       "page_status": 200,
       "source": "2CryptoCalc"
     }
